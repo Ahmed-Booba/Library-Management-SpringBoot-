@@ -1,0 +1,134 @@
+[00:00:00.936] Server  LOG     
+[00:00:00.936] Server  LOG        We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:00.937] Server  LOG        The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:00.938] Server  LOG        	- include was updated to add '.next/dev/types/**/*.ts'
+[00:00:00.938] Server  LOG     
+[00:00:00.939] Server  LOG        The following mandatory changes were made to your tsconfig.json:
+
+[00:00:00.939] Server  LOG        	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+[00:00:00.939] Server  LOG     
+[00:00:01.101] Server  LOG      ✓ Ready in 772ms
+[00:00:22.500] Server  LOG      ○ Compiling / ...
+[00:00:25.162] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:25.173] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:25.599] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:25.610] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:35.751] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:35.751] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:35.751] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765836612873}
+[00:00:48.262] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/books color: rgb(120, 120, 120) color: inherit {"dp":"/books","o":"http://localhost:3000/books","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765836625309}
+[00:00:54.105] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/authors color: rgb(120, 120, 120) color: inherit {"dp":"/authors","o":"http://localhost:3000/authors","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765836631226}
+[00:00:59.141] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/books color: rgb(120, 120, 120) color: inherit {"dp":"/books","o":"http://localhost:3000/books","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765836636205}
+[00:04:17.527] Server  LOG      ✓ Compiled in 326ms
+[00:04:26.002] Server  LOG      ✓ Compiled in 533ms
+[00:05:26.929] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:26.965] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:27.327] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:05:27.327] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/books","route":"/books"}
+[00:05:27.327] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/books color: rgb(120, 120, 120) color: inherit {"dp":"/books","o":"http://localhost:3000/books","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765836904449}
+[00:05:27.691] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:05:27.691] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/books","route":"/books"}
+[00:05:27.691] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/books color: rgb(120, 120, 120) color: inherit {"dp":"/books","o":"http://localhost:3000/books","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765836904505}
+[00:06:59.521] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:06:59.521] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:07:05.859] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/authors color: rgb(120, 120, 120) color: inherit {"dp":"/authors","o":"http://localhost:3000/authors","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765837002979}
+[00:07:16.189] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/books color: rgb(120, 120, 120) color: inherit {"dp":"/books","o":"http://localhost:3000/books","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765837013173}
+[00:07:16.189] Browser ERROR   {}
+[00:07:16.189] Browser ERROR   {}
+[00:07:16.189] Browser ERROR   {}
+[00:07:16.189] Browser ERROR   {}
+[00:07:20.310] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765837017353}
+[00:07:20.310] Browser ERROR   {}
+[00:07:20.310] Browser ERROR   {}
+[00:09:52.145] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:52.318] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:09:52.318] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:09:52.318] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765837169440}
+[00:09:56.493] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/authors color: rgb(120, 120, 120) color: inherit {"dp":"/authors","o":"http://localhost:3000/authors","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765837173613}
+[00:09:59.305] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/books color: rgb(120, 120, 120) color: inherit {"dp":"/books","o":"http://localhost:3000/books","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765837176423}
+[00:11:11.074] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:11:11.074] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:11:19.807] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/authors color: rgb(120, 120, 120) color: inherit {"dp":"/authors","o":"http://localhost:3000/authors","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765837256928}
+[00:11:23.007] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/books color: rgb(120, 120, 120) color: inherit {"dp":"/books","o":"http://localhost:3000/books","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765837260077}
+[00:11:23.984] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765837261101}
+[00:11:34.429] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/books color: rgb(120, 120, 120) color: inherit {"dp":"/books","o":"http://localhost:3000/books","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765837271502}
+[00:12:06.073] Browser ERROR   A component is changing an uncontrolled input to be controlled. This is likely caused by the value changing from undefined to a defined value, which should not happen. Decide between using a controlled or uncontrolled input element for the lifetime of the component. More info: https://react.dev/link/controlled-components
+[00:12:08.904] Browser LOG     Update not implemented in this refactor step
+[00:15:18.636] Server  LOG      ✓ Compiled in 114ms
+[00:15:37.833] Server  LOG      ✓ Compiled in 498ms
+[00:16:18.732] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:19.021] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:16:19.021] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/books","route":"/books"}
+[00:16:19.021] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/books color: rgb(120, 120, 120) color: inherit {"dp":"/books","o":"http://localhost:3000/books","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765837556143}
+[00:16:33.500] Browser LOG     Update not implemented in this refactor step
+[00:16:43.773] Browser LOG     Update not implemented in this refactor step
+[00:18:04.449] Server  LOG      ✓ Compiled in 716ms
+[00:18:05.271] Browser ERROR   ./app/books/page.tsx:198:27
+Parsing ecmascript source code failed
+  196 |                       <div className="aspect-[3/4] relative overflow-hidden bg-muted">
+  197 |                         <img
+> 198 |                           <img
+      |                           ^
+  199 |                           src={book.coverImage || "/placeholder.svg?height=400&width=300&query=book cover"}
+  200 |                           alt={book.title}
+  201 |                           className="w-full h-full object-cover"
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./app/books/page.tsx [Client Component Browser]
+    ./app/books/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/books/page.tsx [Client Component SSR]
+    ./app/books/page.tsx [Server Component]
+[00:18:05.688] Browser ERROR   ./app/books/page.tsx:198:27
+Parsing ecmascript source code failed
+  196 |                       <div className="aspect-[3/4] relative overflow-hidden bg-muted">
+  197 |                         <img
+> 198 |                           <img
+      |                           ^
+  199 |                           src={book.coverImage || "/placeholder.svg?height=400&width=300&query=book cover"}
+  200 |                           alt={book.title}
+  201 |                           className="w-full h-full object-cover"
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./app/books/page.tsx [Client Component Browser]
+    ./app/books/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/books/page.tsx [Client Component SSR]
+    ./app/books/page.tsx [Server Component]
+[00:18:05.688] Browser ERROR   ./app/books/page.tsx:198:27
+Parsing ecmascript source code failed
+  196 |                       <div className="aspect-[3/4] relative overflow-hidden bg-muted">
+  197 |                         <img
+> 198 |                           <img
+      |                           ^
+  199 |                           src={book.coverImage || "/placeholder.svg?height=400&width=300&query=book cover"}
+  200 |                           alt={book.title}
+  201 |                           className="w-full h-full object-cover"
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./app/books/page.tsx [Client Component Browser]
+    ./app/books/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/books/page.tsx [Client Component SSR]
+    ./app/books/page.tsx [Server Component]
+[00:18:35.365] Server  LOG      ✓ Compiled in 208ms
+[00:24:32.746] Browser ERROR   {}
+[00:25:58.761] Browser ERROR   {}
+[00:27:08.300] Browser ERROR   {}
+[00:31:54.746] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:31:54.990] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:31:54.990] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/books","route":"/books"}
+[00:31:54.990] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/books color: rgb(120, 120, 120) color: inherit {"dp":"/books","o":"http://localhost:3000/books","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765838492096}

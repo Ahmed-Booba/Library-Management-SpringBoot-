@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  # This service defines your MySQL database container
+  db:
+    image: mysql:8.0
+    container_name: lab4_mysql_db # The name we successfully used to connect
+    restart: always
+    environment:
+      # --- IMPORTANT: SET THESE PASSWORDS ---
+      MYSQL_ROOT_PASSWORD: my_root_password_123      # Root password
+      MYSQL_DATABASE: library_db                     # Database name for Spring Boot
+      MYSQL_USER: library                            # User for Spring Boot
+      MYSQL_PASSWORD: secure_library_pw              # Password for the 'library' user
+      # --------------------------------------
+    ports:
+      # Exposes MySQL on port 3306 on your host machine
+      - "3306:3306"
+    volumes:
+      # Persist the data so it doesn't disappear when you stop the container
+      - db_data:/var/lib/mysql
+
+# Define the persistent volume
+volumes:
+  db_data:
